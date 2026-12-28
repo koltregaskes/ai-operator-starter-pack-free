@@ -17,7 +17,7 @@ The **PDF edition** is currently pre-launch. The product page offers a waitlist,
 | [`03-harness-reference-card.md`](./03-harness-reference-card.md) | Single-page front+back reference for the wall by your monitor |
 | [`04-operator-prompt-kit.txt`](./04-operator-prompt-kit.txt) | Ten deliberate operator prompts, each with the reasoning |
 | [`05-welcome-note.md`](./05-welcome-note.md) | A short note on how to use the pack |
-| [`aiosp-free-v1.0.0.zip`](./aiosp-free-v1.0.0.zip) | Those four files packed as one small download |
+| [`aiosp-free-v1.0.0.zip`](./aiosp-free-v1.0.0.zip) | Those four files, plus README and LICENCE, packed as one small download |
 | [`LICENCE`](./LICENCE) | CC BY-NC-SA 4.0 |
 
 The three foundation lessons are at:
@@ -59,7 +59,7 @@ The **PDF edition** is separate from these openly licensed source files. Consult
 
 ---
 
-## PDF edition — pre-launch
+## PDF edition - pre-launch
 
 The product page describes a planned PDF bundle with:
 
