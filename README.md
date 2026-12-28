@@ -3,9 +3,9 @@
 > Three lessons, four exercises, one reference card, ten prompts.
 > For people who want to run AI tools properly, not just use them.
 
-This repository is the **free edition** of the [AI Operator Starter Pack](https://airesourcehub.com/starter-pack/). The Markdown source for the worksheets, reference card, and prompt kit lives here, openly licensed for personal use. The lessons themselves are linked back to the original posts on [AI Resource Hub](https://airesourcehub.com/academy/) — read them there.
+This repository is the **free edition** of the [AI Operator Starter Pack](https://theairesourcehub.com/starter-pack/). The Markdown source for the worksheets, reference card, and prompt kit lives here, openly licensed for personal use. The lessons themselves are linked back to the original posts on [AI Resource Hub](https://theairesourcehub.com/academy/) — read them there.
 
-If you want it as one polished, type-set PDF bundle (with the lessons retypeset as a proper reading object, a printable A5 reference card, and a clean cover), the **paid edition** is on [Payhip](https://airesourcehub.com/starter-pack/) for £12 — £9 for the first 100 founders.
+The **PDF edition** is currently pre-launch. The product page offers a waitlist, not a purchase link. The free files below and the three online lessons are available now.
 
 ---
 
@@ -17,14 +17,14 @@ If you want it as one polished, type-set PDF bundle (with the lessons retypeset 
 | [`03-harness-reference-card.md`](./03-harness-reference-card.md) | Single-page front+back reference for the wall by your monitor |
 | [`04-operator-prompt-kit.txt`](./04-operator-prompt-kit.txt) | Ten deliberate operator prompts, each with the reasoning |
 | [`05-welcome-note.md`](./05-welcome-note.md) | A short note on how to use the pack |
-| [`aiosp-free-v1.0.0.zip`](./aiosp-free-v1.0.0.zip) | Those four files packed as one small download |
+| [`aiosp-free-v1.0.0.zip`](./aiosp-free-v1.0.0.zip) | Those four files, plus README and LICENCE, packed as one small download |
 | [`LICENCE`](./LICENCE) | CC BY-NC-SA 4.0 |
 
 The three foundation lessons are at:
 
-1. [What Is a Harness?](https://airesourcehub.com/academy/what-is-a-harness/)
-2. [What Is a Transformer?](https://airesourcehub.com/academy/what-is-a-transformer/)
-3. [Model Layers Explained](https://airesourcehub.com/academy/model-layers-explained/)
+1. [What Is a Harness?](https://theairesourcehub.com/academy/what-is-a-harness/)
+2. [What Is a Transformer?](https://theairesourcehub.com/academy/what-is-a-transformer/)
+3. [Model Layers Explained](https://theairesourcehub.com/academy/model-layers-explained/)
 
 ---
 
@@ -55,21 +55,20 @@ You cannot:
 - Remove attribution
 - Re-licence it
 
-The **paid edition** (PDFs in `airesourcehub.com/starter-pack/`) is sold under standard digital-product personal-use licence — see the licence note inside the bundle.
+The **PDF edition** is separate from these openly licensed source files. Consult the licence included with that edition when it becomes available.
 
 ---
 
-## Get the paid edition
+## PDF edition - pre-launch
 
-The paid edition gives you:
+The product page describes a planned PDF bundle with:
 
-- The **three lessons retypeset as one PDF** with cover, contents, and consistent typography (this is the bit that takes design effort and isn't reproduced here)
-- All four worksheet files as **clean, printable PDFs** ready for the desk
-- The **Harness Reference Card** as a print-ready A5, double-sided
-- A signed **welcome note** that points into deeper material on AI Resource Hub
-- Future updates as the pack improves
+- The **three lessons retypeset as one PDF** with cover, contents, and consistent typography
+- The **Operator Worksheet** as a printable PDF
+- The **Harness Reference Card** as a printable A5 page
+- The **Operator Prompt Kit**
 
-→ [airesourcehub.com/starter-pack](https://airesourcehub.com/starter-pack/)
+The PDFs are still being prepared. See the [Starter Pack product page and waitlist](https://theairesourcehub.com/starter-pack/) for current information.
 
 ---
 
@@ -89,4 +88,4 @@ It is not open to:
 
 The bar is **does this make the operator material more useful for real people doing real work?** If yes, send a PR. If unclear, open an issue first.
 
-— Kol Tregaskes / [AI Resource Hub](https://airesourcehub.com)
+— Kol Tregaskes / [AI Resource Hub](https://theairesourcehub.com)

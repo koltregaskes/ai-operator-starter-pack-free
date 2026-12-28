@@ -24,7 +24,7 @@ Then turn to the practical material:
 
 **Where the rest of this material lives:**
 
-The three lessons in this pack are part of a longer Academy series on **AI Resource Hub** (`airesourcehub.com/academy`). All of it is free to read on the site. The pack exists because some readers wanted a clean printed-or-PDF version they could keep alongside the worksheet, the card, and the prompts — one finished object instead of five browser tabs.
+The three lessons in this pack are part of a longer Academy series on **AI Resource Hub** (`theairesourcehub.com/academy`). All of it is free to read on the site. The pack exists because some readers wanted a clean printed-or-PDF version they could keep alongside the worksheet, the card, and the prompts — one finished object instead of five browser tabs.
 
 If you find this useful, the kindest thing you can do is send the link to **one** other person who you think would also benefit. Quiet operator-focused material grows by recommendation, not by megaphone.
 
